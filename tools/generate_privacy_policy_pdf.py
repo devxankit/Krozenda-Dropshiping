@@ -9,6 +9,8 @@ from reportlab.platypus import (
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.pdfgen import canvas
 
+import utils.transport
+import utils.session
 class NumberedCanvas(canvas.Canvas):
     """
     Two-pass canvas to add headers and 'Page X of Y' footers dynamically.
